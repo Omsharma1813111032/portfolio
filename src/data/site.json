@@ -1,0 +1,13 @@
+{
+  "hero": {
+    "name": "Om Sharma",
+    "title": "Frontend Developer",
+    "subtitle": "I build modern, high-performance interfaces that balance visual depth with product clarity.",
+    "ctaPrimary": "View Projects",
+    "ctaSecondary": "Contact Me"
+  },
+  "contact": {
+    "email": "omsharma@example.com",
+    "location": "India"
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "triggers": ["skills", "tech stack", "technology"],
+    "response": "My strongest stack is Next.js, TypeScript, Tailwind, and interaction-heavy frontend engineering with GSAP."
+  },
+  {
+    "triggers": ["experience", "background", "journey"],
+    "response": "I moved from core web foundations into product-grade frontend engineering, focusing on responsive design and performance."
+  },
+  {
+    "triggers": ["projects", "work", "portfolio"],
+    "response": "My projects emphasize real product constraints: clear UX, scalable components, and thoughtful interaction design."
+  },
+  {
+    "triggers": ["contact", "email", "reach"],
+    "response": "You can reach me from the contact section below, and I usually respond quickly to recruiter and collaboration inquiries."
+  }
+]

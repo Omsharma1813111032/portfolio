@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "orbit-ui-dashboard",
+    "title": "OrbitUI Analytics Experience",
+    "summary": "A high-clarity analytics interface focused on realtime decision making and minimal cognitive load.",
+    "role": "Frontend Engineer",
+    "duration": "Jan 2025 - Mar 2025",
+    "cover": "/images/project-1.svg",
+    "tags": ["Next.js", "Tailwind", "GSAP"],
+    "links": {
+      "live": "#",
+      "github": "#"
+    },
+    "details": {
+      "overview": "The project delivers an analytics-first product interface with strong visual hierarchy, fast interactions, and responsive behavior across device classes.",
+      "problem": "Existing dashboards overloaded users with noisy widgets, hidden actions, and inconsistent navigation patterns.",
+      "solution": "Designed a modular card system with progressive disclosure, action-focused layouts, and animation only where it improved orientation.",
+      "techStack": ["Next.js App Router", "Tailwind CSS", "TypeScript", "GSAP"],
+      "challenges": [
+        {
+          "title": "Layout Density",
+          "content": "Balanced data-rich desktop layouts while preserving scanability and avoiding horizontal overflow on small viewports."
+        },
+        {
+          "title": "Animation Control",
+          "content": "Built animation presets with constrained durations to keep transitions polished without slowing repeat usage."
+        }
+      ],
+      "outcome": "The final UI improved readability, interaction confidence, and overall responsiveness for recruiter demonstration and product storytelling."
+    }
+  },
+  {
+    "slug": "smart-learning-platform",
+    "title": "Smart Learning Platform",
+    "summary": "A project-based learning interface that organizes curriculum, progress, and mentoring touchpoints.",
+    "role": "Full Stack Developer",
+    "duration": "Aug 2024 - Nov 2024",
+    "cover": "/images/project-2.svg",
+    "tags": ["React", "TypeScript", "PostgreSQL"],
+    "links": {
+      "live": "#",
+      "github": "#"
+    },
+    "details": {
+      "overview": "Built a cohesive education platform UI that supports learners with structured project milestones and mentor feedback cycles.",
+      "problem": "Learners struggled to track progress, dependencies, and deadlines when course content was scattered across tools.",
+      "solution": "Implemented a consolidated experience with clear milestone states, guided pathways, and contextual help.",
+      "techStack": ["React", "TypeScript", "Node.js", "PostgreSQL"],
+      "challenges": [
+        {
+          "title": "Information Architecture",
+          "content": "Mapped complex learning paths into simple, predictable screens without reducing feature depth."
+        },
+        {
+          "title": "Responsiveness",
+          "content": "Converted dense desktop interactions into touch-friendly mobile patterns while preserving task completion speed."
+        }
+      ],
+      "outcome": "Delivered a product flow that made learning progress transparent and reduced drop-off during long-form projects."
+    }
+  },
+  {
+    "slug": "ai-support-copilot",
+    "title": "AI Support Copilot",
+    "summary": "An AI-assisted support console concept for triage, answer drafting, and context aggregation.",
+    "role": "Frontend + UX",
+    "duration": "Apr 2025 - Jun 2025",
+    "cover": "/images/project-3.svg",
+    "tags": ["Next.js", "RAG Concepts", "UI Engineering"],
+    "links": {
+      "live": "#",
+      "github": "#"
+    },
+    "details": {
+      "overview": "Designed and prototyped a support agent workspace where AI assists with drafting responses and surfacing relevant context.",
+      "problem": "Support teams spent too much time jumping between documentation, previous tickets, and internal notes.",
+      "solution": "Created a conversation-led interface with contextual side-panels and source-aware recommendation blocks.",
+      "techStack": ["Next.js", "TypeScript", "Tailwind CSS", "Prompt Design"],
+      "challenges": [
+        {
+          "title": "Trust in AI",
+          "content": "Balanced automation with explainability by exposing confidence cues and editable drafts."
+        },
+        {
+          "title": "Interaction Speed",
+          "content": "Optimized panel transitions and keyboard actions for frequent support workflows."
+        }
+      ],
+      "outcome": "The concept demonstrated clear potential for reducing average resolution time while keeping human review in control."
+    }
+  }
+]

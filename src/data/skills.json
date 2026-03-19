@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Frontend",
+    "items": ["Next.js", "React", "TypeScript", "Tailwind CSS", "GSAP", "HTML/CSS"]
+  },
+  {
+    "title": "Backend",
+    "items": ["Node.js", "Express", "PostgreSQL", "REST APIs"]
+  },
+  {
+    "title": "Tools",
+    "items": ["Git", "GitHub", "Vercel", "Postman", "Figma"]
+  }
+]
