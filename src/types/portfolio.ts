@@ -36,6 +36,11 @@ export interface JourneyStep {
   description: string;
 }
 
+export interface AwardItem {
+  title: string;
+  variant?: "primary" | "accent";
+}
+
 export interface SiteContent {
   hero: {
     name: string;
@@ -43,14 +48,29 @@ export interface SiteContent {
     subtitle: string;
     ctaPrimary: string;
     ctaSecondary: string;
+    highlights?: string[];
   };
   contact: {
     email: string;
     location: string;
+    phone?: string;
+  };
+  links?: {
+    github?: string;
+    portfolio?: string;
+    linkedin?: string;
+    resume?: string;
   };
 }
 
 export interface ChatPreset {
   triggers: string[];
   response: string;
+}
+
+export interface JournalPost {
+  title: string;
+  image: string;
+  link: string;
+  source: string;
 }

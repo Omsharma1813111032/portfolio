@@ -2,17 +2,11 @@ import Image from "next/image";
 
 import { Container } from "@/components/ui/Container";
 import { MotionReveal } from "@/components/ui/MotionReveal";
-
-const posts = [
-  { title: "Technology and Product Clarity", image: "/images/blog-1.svg" },
-  { title: "Why Motion Matters in UX", image: "/images/blog-2.svg" },
-  { title: "AI + Frontend Delivery", image: "/images/blog-3.svg" },
-  { title: "Debugging Interface Complexity", image: "/images/blog-2.svg" },
-  { title: "Performance in Modern Apps", image: "/images/blog-1.svg" },
-  { title: "Building for Recruiter Impact", image: "/images/blog-3.svg" },
-];
+import { getJournalPosts } from "@/lib/data";
 
 export function Journal() {
+  const posts = getJournalPosts();
+
   return (
     <section id="journal" className="section-space">
       <Container>
@@ -25,12 +19,25 @@ export function Journal() {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {posts.map((post, index) => (
             <MotionReveal key={`${post.title}-${index.toString()}`} delay={index * 0.04}>
-              <article className="group overflow-hidden rounded-xl border border-border bg-surface">
+              <a
+                href={post.link}
+                target={post.link === "#" ? undefined : "_blank"}
+                rel={post.link === "#" ? undefined : "noreferrer"}
+                className="group block overflow-hidden rounded-xl border border-border bg-surface"
+              >
                 <div className="relative h-40">
-                  <Image src={post.image} alt={post.title} fill className="object-cover transition-transform duration-500 group-hover:scale-105" />
+                  <Image
+                    src={post.image}
+                    alt={post.title}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
                 </div>
-                <h3 className="p-4 text-sm font-semibold text-text-primary">{post.title}</h3>
-              </article>
+                <div className="p-4">
+                  <p className="mb-2 text-xs uppercase tracking-[0.15em] text-accent">{post.source}</p>
+                  <h3 className="text-sm font-semibold text-text-primary">{post.title}</h3>
+                </div>
+              </a>
             </MotionReveal>
           ))}
         </div>

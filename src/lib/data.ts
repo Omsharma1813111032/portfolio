@@ -1,8 +1,17 @@
+import awardsData from "@/data/awards.json";
+import journalData from "@/data/journal.json";
 import journeyData from "@/data/journey.json";
 import projectsData from "@/data/projects.json";
 import siteData from "@/data/site.json";
 import skillsData from "@/data/skills.json";
-import type { JourneyStep, Project, SiteContent, SkillCategory } from "@/types/portfolio";
+import type {
+  AwardItem,
+  JournalPost,
+  JourneyStep,
+  Project,
+  SiteContent,
+  SkillCategory,
+} from "@/types/portfolio";
 
 function isStringArray(value: unknown): value is string[] {
   return Array.isArray(value) && value.every((item) => typeof item === "string");
@@ -70,7 +79,34 @@ function isSiteContent(value: unknown): value is SiteContent {
     typeof site.hero.ctaSecondary === "string" &&
     !!site.contact &&
     typeof site.contact.email === "string" &&
-    typeof site.contact.location === "string"
+    typeof site.contact.location === "string" &&
+    (!site.contact.phone || typeof site.contact.phone === "string")
+  );
+}
+
+function isAwardItem(value: unknown): value is AwardItem {
+  if (!value || typeof value !== "object") {
+    return false;
+  }
+
+  const award = value as AwardItem;
+  return (
+    typeof award.title === "string" &&
+    (award.variant === undefined || award.variant === "primary" || award.variant === "accent")
+  );
+}
+
+function isJournalPost(value: unknown): value is JournalPost {
+  if (!value || typeof value !== "object") {
+    return false;
+  }
+
+  const post = value as JournalPost;
+  return (
+    typeof post.title === "string" &&
+    typeof post.image === "string" &&
+    typeof post.link === "string" &&
+    typeof post.source === "string"
   );
 }
 
@@ -93,6 +129,16 @@ export function getSkills() {
   return Array.isArray(parsed) ? parsed.filter(isSkillCategory) : [];
 }
 
+export function getAwards() {
+  const parsed = awardsData as unknown;
+  return Array.isArray(parsed) ? parsed.filter(isAwardItem) : [];
+}
+
+export function getJournalPosts() {
+  const parsed = journalData as unknown;
+  return Array.isArray(parsed) ? parsed.filter(isJournalPost) : [];
+}
+
 export function getSiteContent() {
   const parsed = siteData as unknown;
   return isSiteContent(parsed)
@@ -104,10 +150,18 @@ export function getSiteContent() {
           subtitle: "Build interfaces with quality and performance in mind.",
           ctaPrimary: "View Projects",
           ctaSecondary: "Contact Me",
+          highlights: ["Production-ready frontend", "Performance-driven UI"],
         },
         contact: {
           email: "your-email@example.com",
           location: "Your Location",
+          phone: "+91-000-0000-000",
+        },
+        links: {
+          github: "https://github.com/your-username",
+          portfolio: "https://portfolio.example.com",
+          linkedin: "https://linkedin.com/in/your-handle",
+          resume: "/files/your-resume.pdf",
         },
       };
 }

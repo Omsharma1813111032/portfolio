@@ -9,7 +9,6 @@ import { Journal } from "@/components/sections/Journal";
 import { Photography } from "@/components/sections/Photography";
 import { Projects } from "@/components/sections/Projects";
 import { Services } from "@/components/sections/Services";
-import { Testimonials } from "@/components/sections/Testimonials";
 
 export default function Home() {
   return (
@@ -21,7 +20,6 @@ export default function Home() {
         <Projects />
         <Awards />
         <Photography />
-        <Testimonials />
         <Journal />
         <Contact />
         <FAQ />

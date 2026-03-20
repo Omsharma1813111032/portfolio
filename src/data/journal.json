@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Portfolio Overview and Project Highlights",
+    "image": "/images/blog-1.svg",
+    "link": "https://portfolio-om108.vercel.app",
+    "source": "Portfolio"
+  },
+  {
+    "title": "GitHub: Source Code and Build Approach",
+    "image": "/images/blog-2.svg",
+    "link": "https://github.com/Omsharma1813111032",
+    "source": "GitHub"
+  },
+  {
+    "title": "LinkedIn Posts Feed",
+    "image": "/images/blog-3.svg",
+    "link": "#",
+    "source": "LinkedIn (Add URL)"
+  }
+]

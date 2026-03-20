@@ -16,7 +16,7 @@ const navItems = [
 
 export function Header() {
   const [open, setOpen] = useState(false);
-  const { hero } = getSiteContent();
+  const { hero, links } = getSiteContent();
 
   return (
     <>
@@ -30,11 +30,11 @@ export function Header() {
           <span className="block h-0.5 w-5 bg-current" />
           <span className="-mt-4 block h-0.5 w-3 bg-current" />
         </button>
-        <p className="font-heading text-2xl leading-5 text-text-primary">
+        {/* <p className="font-heading text-2xl leading-5 text-text-primary">
           {hero.name.split(" ")[0]}
           <br />
           {hero.name.split(" ").slice(1).join(" ")}.
-        </p>
+        </p> */}
       </div>
 
       <aside
@@ -73,7 +73,7 @@ export function Header() {
 
             <div className="mt-10 flex flex-col items-center gap-4">
               <a
-                href="/resume.pdf"
+                href={links?.resume ?? "/files/Om_Sharma_FullStack.pdf"}
                 download
                 className="rounded-full bg-lime-300 px-8 py-3 text-sm font-semibold text-[#0d1220] hover:bg-lime-200"
               >

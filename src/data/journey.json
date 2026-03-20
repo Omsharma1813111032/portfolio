@@ -1,22 +1,22 @@
 [
   {
-    "year": "2023",
-    "title": "Foundation",
-    "description": "Started building production-minded web applications with a focus on clean component design."
+    "year": "Aug 2018 - Jun 2021",
+    "title": "Diploma in Information Technology",
+    "description": "Rajokari Institute of Technology, Delhi - Built core software and web engineering foundations."
   },
   {
-    "year": "2024",
-    "title": "Deep Frontend",
-    "description": "Specialized in responsive UI systems, accessibility, and performance-driven interaction design."
+    "year": "Aug 2021 - Jun 2024",
+    "title": "B.Tech in Computer Science",
+    "description": "Krishna Engineering College, U.P. - Strengthened full stack engineering and scalable application design skills."
   },
   {
-    "year": "2025",
-    "title": "Product Engineering",
-    "description": "Shifted from page building to full product thinking: flow, constraints, and user outcomes."
+    "year": "Jul 2023 - Aug 2023",
+    "title": "Intern, Essenz Lovo (Remote)",
+    "description": "Worked on client-facing platforms with PHP, WordPress, HTML/CSS, and MySQL while collaborating directly on feature requirements."
   },
   {
-    "year": "2026",
-    "title": "Recruiter-ready Portfolio",
-    "description": "Curated impact stories and shipped an interactive portfolio focused on clarity and technical execution."
+    "year": "Feb 2024 - Present",
+    "title": "Full Stack Developer, Abhiwan Technology",
+    "description": "Delivered 10+ production-grade enterprise apps, built scalable APIs, implemented Docker CI/CD workflows, and shipped cloud integrations."
   }
 ]

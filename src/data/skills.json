@@ -1,14 +1,22 @@
 [
   {
     "title": "Frontend",
-    "items": ["Next.js", "React", "TypeScript", "Tailwind CSS", "GSAP", "HTML/CSS"]
+    "items": ["React.js", "Next.js", "Redux Toolkit", "TypeScript", "Tailwind CSS"]
   },
   {
     "title": "Backend",
-    "items": ["Node.js", "Express", "PostgreSQL", "REST APIs"]
+    "items": ["Node.js", "Express.js", "REST API", "JWT/OAuth"]
   },
   {
-    "title": "Tools",
-    "items": ["Git", "GitHub", "Vercel", "Postman", "Figma"]
+    "title": "Database",
+    "items": ["MongoDB", "MySQL", "PostgreSQL"]
+  },
+  {
+    "title": "Tools & DevOps",
+    "items": ["Docker", "Git", "CI/CD (Coolify)", "Postman", "Swagger"]
+  },
+  {
+    "title": "Other",
+    "items": ["Agile/Scrum", "Cloud (AWS/GCP/Azure)", "Web3 Integration"]
   }
 ]

@@ -1,13 +1,24 @@
 {
   "hero": {
     "name": "Om Sharma",
-    "title": "Frontend Developer",
-    "subtitle": "I build modern, high-performance interfaces that balance visual depth with product clarity.",
-    "ctaPrimary": "View Projects",
-    "ctaSecondary": "Contact Me"
+    "title": "Full Stack Developer",
+    "subtitle": "Full Stack Engineer focused on enterprise-grade applications, scalable APIs, real-time systems, and modern frontend architecture.",
+    "ctaPrimary": "Hire Me",
+    "ctaSecondary": "Download Resume",
+    "highlights": [
+      "10+ enterprise apps delivered",
+      "React/Next.js + Node/Express",
+      "Docker + CI/CD + cloud deployment"
+    ]
   },
   "contact": {
-    "email": "omsharma@example.com",
-    "location": "India"
+    "email": "sharma.om6276@gmail.com",
+    "location": "Noida, Uttar Pradesh, India",
+    "phone": "+91-782-7113-407"
+  },
+  "links": {
+    "github": "https://github.com/Omsharma1813111032",
+    "portfolio": "https://portfolio-om108.vercel.app",
+    "resume": "/files/Om_Sharma_FullStack.pdf"
   }
 }

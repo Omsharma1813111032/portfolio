@@ -1,9 +1,10 @@
 import { Container } from "@/components/ui/Container";
 import { MotionReveal } from "@/components/ui/MotionReveal";
-
-const awards = ["Top Performer", "Design Sprint", "Hackathon Finalist", "MVP Builder", "UI Challenge Winner"];
+import { getAwards } from "@/lib/data";
 
 export function Awards() {
+  const awards = getAwards();
+
   return (
     <section id="awards" className="section-space">
       <Container>
@@ -15,14 +16,14 @@ export function Awards() {
             <div className="mt-8 flex flex-wrap items-end gap-4">
               {awards.map((award, index) => (
                 <div
-                  key={award}
+                  key={award.title}
                   className={`grid place-items-center rounded-full border border-white/10 px-5 text-center text-sm font-medium ${
-                    index % 2 === 0
-                      ? "h-24 w-24 bg-[#101d32] text-text-primary"
-                      : "h-28 w-28 bg-lime-300 text-[#0d1220]"
+                    award.variant === "accent" || (award.variant === undefined && index % 2 !== 0)
+                      ? "h-28 w-28 bg-lime-300 text-[#0d1220]"
+                      : "h-24 w-24 bg-[#101d32] text-text-primary"
                   }`}
                 >
-                  {award}
+                  {award.title}
                 </div>
               ))}
             </div>
