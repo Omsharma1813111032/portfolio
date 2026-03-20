@@ -6,7 +6,6 @@ import { Footer } from "@/components/sections/Footer";
 import { Header } from "@/components/sections/Header";
 import { Hero } from "@/components/sections/Hero";
 import { Journal } from "@/components/sections/Journal";
-import { Photography } from "@/components/sections/Photography";
 import { Projects } from "@/components/sections/Projects";
 import { Services } from "@/components/sections/Services";
 
@@ -19,7 +18,6 @@ export default function Home() {
         <Services />
         <Projects />
         <Awards />
-        <Photography />
         <Journal />
         <Contact />
         <FAQ />

@@ -25,12 +25,13 @@ export function Journal() {
                 rel={post.link === "#" ? undefined : "noreferrer"}
                 className="group block overflow-hidden rounded-xl border border-border bg-surface"
               >
-                <div className="relative h-40">
+                <div className="relative h-48 bg-[#0d1628]">
                   <Image
                     src={post.image}
                     alt={post.title}
                     fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   />
                 </div>
                 <div className="p-4">

@@ -18,6 +18,7 @@ export function generateStaticParams() {
 export default async function ProjectDetailsPage({ params }: ProjectDetailsPageProps) {
   const { slug } = await params;
   const project = getProjectBySlug(slug);
+  const isPlaceholderCover = project ? /^\/images\/project-\d+\.svg$/.test(project.cover) : false;
 
   if (!project) {
     notFound();
@@ -54,14 +55,21 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsPageP
           </div>
 
           <div className="relative h-72 overflow-hidden rounded-2xl border border-border">
-            <Image
-              src={project.cover}
-              alt={`${project.title} cover image`}
-              fill
-              className="object-cover"
-              sizes="(max-width: 1024px) 100vw, 50vw"
-              priority
-            />
+            {isPlaceholderCover ? (
+              <div className="relative flex h-full items-end bg-[radial-gradient(circle_at_75%_18%,rgba(34,211,238,0.28),transparent_35%),radial-gradient(circle_at_20%_85%,rgba(99,102,241,0.34),transparent_45%),linear-gradient(160deg,#0c1220,#111d35)] p-6">
+                <div className="absolute inset-0 opacity-40 [background:linear-gradient(rgba(255,255,255,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.06)_1px,transparent_1px)] [background-size:30px_30px]" />
+                <p className="relative text-lg font-semibold text-text-primary">{project.title}</p>
+              </div>
+            ) : (
+              <Image
+                src={project.cover}
+                alt={`${project.title} cover image`}
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                priority
+              />
+            )}
           </div>
         </div>
 
