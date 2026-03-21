@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "OrbitUI v1 | Om Sharma",
+  title: "Full Stack Developer | Om Sharma",
   description: "Interactive recruiter-focused portfolio with modern UI and responsive UX.",
 };
 

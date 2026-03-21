@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { Badge } from "@/components/ui/Badge";
-import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { getProjectBySlug, getProjects } from "@/lib/data";
 
@@ -39,18 +38,6 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsPageP
               {project.tags.map((tag) => (
                 <Badge key={tag}>{tag}</Badge>
               ))}
-            </div>
-            <div className="flex flex-wrap gap-3">
-              {project.links.live ? (
-                <Link href={project.links.live} target="_blank" rel="noreferrer">
-                  <Button>Live Demo</Button>
-                </Link>
-              ) : null}
-              {project.links.github ? (
-                <Link href={project.links.github} target="_blank" rel="noreferrer">
-                  <Button variant="secondary">GitHub</Button>
-                </Link>
-              ) : null}
             </div>
           </div>
 
